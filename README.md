@@ -1,6 +1,6 @@
 # Aarón Franco
 
-Technical founder building AI-native businesses and founder of **Frontiera**, where we help enterprises redesign business operations around AI—not by adding AI to existing workflows, but by building AI-native processes from the ground up.
+Technical founder building AI-native businesses and founder of **[Frontiera Labs](https://www.frontieralabs.com/)**, where we help enterprises redesign business operations around AI—not by adding AI to existing workflows, but by building AI-native processes from the ground up.
 
 My work focuses on solving complex operational challenges inside large organizations by designing Human-in-the-Loop AI systems that combine AI agents with human oversight to improve efficiency, quality, governance, and decision-making in production environments.
 
